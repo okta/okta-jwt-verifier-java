@@ -37,6 +37,21 @@
             <groupId>io.github.hakky54</groupId>
             <artifactId>sslcontext-kickstart-for-pem</artifactId>
         </dependency>
+        <!-- Declared directly (not only in dependencyManagement) so consumers resolve the
+             patched Bouncy Castle instead of the version sslcontext-kickstart-for-pem brings in:
+             CVE-2026-5588, CVE-2025-8916 -->
+        <dependency>
+            <groupId>org.bouncycastle</groupId>
+            <artifactId>bcprov-jdk18on</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.bouncycastle</groupId>
+            <artifactId>bcpkix-jdk18on</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.bouncycastle</groupId>
+            <artifactId>bcutil-jdk18on</artifactId>
+        </dependency>
 
         <!-- test deps -->
         <dependency>
